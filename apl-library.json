@@ -1,20 +1,20 @@
 {
-  "name": "stringcase",
-  "package": "stringcase",
-  "version": "1.0.0",
-  "title": "مكتبة stringcase — مكتبة stringcase للغة APL للغة APL",
-  "description": "مكتبة stringcase للغة APL. كلمات عربية للغة APL تلف حزمة stringcase.",
-  "entry": "stringcase_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "stringcase"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "stringcase"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-stringcase"
+ "name": "stringcase",
+ "package": "stringcase",
+ "version": "1.0.0",
+ "title": "مكتبة stringcase للغة APL",
+ "description": "مكتبة stringcase للغة APL. كلمات عربية للغة APL تلف حزمة stringcase.",
+ "entry": "stringcase_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "stringcase"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "stringcase"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-stringcase"
 }
